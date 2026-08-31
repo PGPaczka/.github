@@ -2,6 +2,7 @@
 
 Witaj w organizacji **PGPaczka** - centralnym repozytorium kodu i narzędzi dla Paczki dla kierunku Informatyka na Politechnice Gdańskiej.
 
+[![Discord](https://img.shields.io/badge/Pierwsza%20rzecz:%20Weryfikacja-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/8MVeYzChkT)  
 ![Static Badge](https://img.shields.io/badge/START%20TUTAJ-paczka--content-red?style=for-the-badge)
 
 ---
